@@ -9,9 +9,10 @@ class Category extends Model
 {
     use HasFactory;
 
-    protected $fillable = ["name", "isActive"];
+    protected $fillable = ['name', 'is_active'];
 
-    public function baverages(){
-        return $this->belongsToMany(Baverage::class);
+    public function products()
+    {
+        return $this->hasMany(Product::class);
     }
 }

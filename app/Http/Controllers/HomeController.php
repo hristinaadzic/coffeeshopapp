@@ -6,6 +6,7 @@ use App\Models\Baverage;
 use App\Models\Category;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use App\Models\Product;
 
 class HomeController extends Controller
 {
@@ -16,7 +17,8 @@ class HomeController extends Controller
      */
     public function index()
     {
-        return view("pages.home");
+        $products = Product::with('category')->get();
+        return view("pages.home", compact('products'));
     }
 
     /**

@@ -4,8 +4,35 @@
 /* Mobile Layout: 320px */
 /* Wide Mobile Layout: 480px */
 /* =================================== */
-/*  Basic Style 
+/*  Basic Style
 /* =================================== */
+:root {
+    --bs-coffee: #b68834;
+}
+
+/* Ako koristiš Bootstrap 4 ili starije */
+.btn-coffee {
+    background-color: #b68834 !important;
+    border-color: #b68834 !important;
+    color: #fff !important;
+}
+
+.btn-coffee:hover,
+.btn-coffee:focus,
+.btn-coffee:active {
+    background-color: #a6782d !important;
+    border-color: #a6782d !important;
+    color: #fff !important;
+}
+
+.coffee {
+    background-color: #b68834 !important;
+}
+
+.text-coffee {
+    color: #b68834 !important;
+}
+
 ::-moz-selection {
   /* Code for Firefox */
   background-color: #b68834;
@@ -2749,4 +2776,76 @@ body.mobile-nav-active #mobile-nav-toggle {
 
 .switch-wrap p {
   margin: 0;
+}
+
+/* Tekst u tonovima kafe */
+.text-coffee {
+    color: #6f4e37 !important; /* tamna kafa */
+}
+
+/* Dugmad u tonovima kafe */
+.btn-coffee {
+    background-color: #6f4e37; !important;
+    color: #fff; !important;
+    border: none; !important;
+}
+
+.btn-coffee:hover {
+    background-color: #5a3d2b; !important;
+    color: #fff; !important;
+}
+
+/* Kartice proizvoda */
+.card {
+    border: 1px solid #d2b48c; /* svetla kafa */ !important;
+}
+
+/* Linkovi u sidebar-u */
+.list-group-item a {
+    text-decoration: none;
+}
+
+.list-group-item.active {
+    background-color: #6f4e37;
+    border-color: #6f4e37;
+}
+
+.list-group-item.active a {
+    color: #fff;
+}
+
+/* Opcionalno: hover efekat na kartice */
+.card:hover {
+    box-shadow: 0 4px 12px rgba(111,78,55,0.4);
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #a6785c;
+    box-shadow: 0 0 0 0.2rem rgba(166,120,92,.25);
+}
+
+.text-coffee {
+    color: #5c3a21;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #a6785c;
+    color: #fff;
+    border-radius: 10px 10px 0 0;
+}
+
+.nav-tabs .nav-link {
+    color: #5c3a21;
+}
+
+.tab-content .tab-pane {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease-in-out;
+}
+
+.tab-content .tab-pane.show.active {
+    opacity: 1;
+    transform: translateY(0);
 }

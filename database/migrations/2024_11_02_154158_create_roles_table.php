@@ -19,10 +19,6 @@ return new class extends Migration
             $table->timestamps();
         });
 
-        Schema::table('users', function (Blueprint $table) {
-            $table->foreignId('role_id')->default(2)->constrained('roles')->onDelete('cascade');
-            $table->dropColumn('role');
-        });
     }
 
     /**
